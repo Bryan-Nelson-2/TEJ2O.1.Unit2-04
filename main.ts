@@ -6,7 +6,7 @@
 */
 
 // Variable for temperature
-let Temperature: number
+let Temperature = input.temperature()
 
 basic.clearScreen()
 basic.showIcon(IconNames.Happy)
@@ -16,7 +16,7 @@ basic.pause(1000)
 
 input.onButtonPressed(Button.A, function () {
     basic.clearScreen()
-    basic.showString('The temperature is' +  input.temperature())
+    basic.showString('The temperature is' + Temperature  )
     basic.clearScreen()
     basic.showIcon(IconNames.Happy)
     basic.pause(1000)

@@ -1,19 +1,19 @@
 /* Copyright (c) 2020 MTHS All rights reserved
  *
- * Created by: Bryan
+ * Created by: Alex
  * Created on: Sep 2025
- * This program shows the temperature when button A is pressed
+ * This program shows the temperature when button A is pressed.
 */
 
-// Variable for temperature
+// variable for temperature
 let Temperature: number
 
+// shows a happy face
 basic.clearScreen()
 basic.showIcon(IconNames.Happy)
 basic.pause(1000)
 
 // when button A is pressed the temperature is shown
-
 input.onButtonPressed(Button.A, function () {
     Temperature = input.temperature()
     basic.clearScreen()
@@ -21,5 +21,4 @@ input.onButtonPressed(Button.A, function () {
     basic.clearScreen()
     basic.showIcon(IconNames.Happy)
     basic.pause(1000)
-
 })
